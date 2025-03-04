@@ -1,18 +1,18 @@
-**Date:** 25th February, 2025
-**Platform:** Google Meet
-**Project Name:** Pharmacy Data Analytics Dashboard
+**Date:** 25th February, 2025 <br>
+**Platform:** Google Meet <br>
+**Project Name:** Pharmacy Data Analytics Dashboard <br>
 
-**Attendees:**
+**Attendees:** <br>
 Ayesha Siddika <br>
 Sanjida Khanom <br>
 Omar Farque <br>
 Sadia Mehrin Rahi <br>
 Istiyak Hasan Maruf <br>
 
-**Objective of the Meeting:**
+**Objective of the Meeting:** <br>
 The primary objective of this meeting was to discuss the initial planning and technical aspects of the Pharmacy Data Analytics Dashboard project. The discussion aimed to finalize the technology stack, define key features, and outline the database structure for the project. Additionally, the meeting focused on the preparation of the project proposal and presentation slides.
 
-**Discussion Points:**
+**Discussion Points:** <br>
 **1. Technology Stack Selection:**
 * Backend: Node.js (Express.js)
 * Frontend: React.js
