@@ -1,5 +1,5 @@
 **Date:** 25th February, 2025 <br>
-**Time: 10:30pm - 12:30am** <br>
+**Time:** 10:30pm - 12:30am <br>
 **Platform:** Google Meet <br>
 **Project Name:** Pharmacy Data Analytics Dashboard <br>
 
