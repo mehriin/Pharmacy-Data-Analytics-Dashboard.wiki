@@ -1,13 +1,13 @@
-### **Date:** 25th February, 2025 <br>
-### **Platform:** Google Meet <br>
-### **Project Name:** Pharmacy Data Analytics Dashboard <br>
+**Date:** 25th February, 2025 <br>
+**Platform:** Google Meet <br>
+**Project Name:** Pharmacy Data Analytics Dashboard <br>
 
 ## **Attendees:** <br>
-> Ayesha Siddika <br>
-> Sanjida Khanom <br>
-> Omar Farque <br>
-> Sadia Mehrin Rahi <br>
-> Istiyak Hasan Maruf <br>
+> Ayesha Siddika (22234103099) <br>
+> Sanjida Khanom (22234103103) <br>
+> Omar Farque (22234103118) <br>
+> Sadia Mehrin Rahi (22234103122) <br>
+> Istiyak Hasan Maruf (22234103130) <br>
 
 ### **Objective of the Meeting:** <br>
 The primary objective of this meeting was to discuss the initial planning and technical aspects of the Pharmacy Data Analytics Dashboard project. The discussion aimed to finalize the technology stack, define key features, and outline the database structure for the project. Additionally, the meeting focused on the preparation of the project proposal and presentation slides.
